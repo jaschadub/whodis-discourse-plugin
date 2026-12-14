@@ -1,0 +1,5 @@
+en:
+  site_settings:
+    whodis_enabled: "Show who invited each member, and who each member has invited."
+    whodis_visible_to: "Who can see inviter information: everyone, members (anyone logged in), or staff only. This also applies to the 'Invited By' line Discourse shows on profiles."
+    whodis_show_on_posts: "Show 'invited by' next to the author's name on every post."

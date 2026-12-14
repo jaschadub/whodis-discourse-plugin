@@ -1,0 +1,13 @@
+plugins:
+  whodis_enabled:
+    default: true
+    client: true
+  whodis_visible_to:
+    type: enum
+    default: members
+    choices:
+      - everyone
+      - members
+      - staff
+  whodis_show_on_posts:
+    default: true

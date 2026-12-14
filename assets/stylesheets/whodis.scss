@@ -1,0 +1,20 @@
+.whodis-post-inviter {
+  margin-left: 0.5em;
+  font-size: var(--font-down-1);
+  font-weight: normal;
+  color: var(--primary-medium);
+  white-space: nowrap;
+
+  a {
+    color: inherit;
+  }
+}
+
+.user-card .whodis-card-inviter {
+  margin-right: 0.75em;
+}
+
+.whodis-invitees dd a + a::before {
+  content: ", ";
+  color: var(--primary-medium);
+}
